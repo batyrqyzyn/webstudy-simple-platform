@@ -1,0 +1,152 @@
+body{
+  background-color: #e8e2ff;
+  margin:0;
+}
+header{
+  background-color:black;
+  color:white;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-around;
+  align-items:center;
+}
+h1{
+  margin:0;
+}
+h3{
+  margin:0;
+}
+ul{
+  display:flex;
+  flex-direction:row;
+  gap:10px;
+}
+li{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+  color:white;
+}
+.home-page{
+  background-color: #c5b7ff;
+  height:500px;
+  width:100%;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:white;
+}
+.home-page p{
+  color:rgb(218, 218, 218);
+}
+.homebtn{
+  width: 100px;
+  height:50px;
+}
+.aboutus{
+  display:flex;
+  flex-direction:column;
+  color:black;
+  height:300px;
+  width:100%;
+  justify-content:center;
+  align-items:center;
+  background-color: white;
+}
+.services-page h4{
+  color:black;
+  font-size: 30px;
+}
+.services-page{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+.servicecarts{
+  display:flex;
+  flex-direction:row;
+  gap:20px;
+  justify-content:center;
+  padding-left:10px;
+}
+.fcart{
+  height:200px;
+  width:320px;
+  background-color:white;
+  border-radius:5px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  box-shadow: 1px 1px 3px rgba(0,0,0,0.2)
+}
+.scart{
+  height:200px;
+  width:320px;
+  background-color:white;
+  border-radius:5px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align: center;
+  box-shadow: 1px 1px 3px rgba(0,0,0,0.2)
+}
+.tcart{
+  height:200px;
+  width:320px;
+  background-color:white;
+  border-radius:5px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  box-shadow: 1px 1px 3px rgba(0,0,0,0.2)
+}
+.contactcart{
+display:flex;
+flex-direction:column;
+align-items:center;
+margin:50px;
+border-radius:5px;
+text-align:center;
+
+}
+.left-right{
+height:250px;
+  width:600px;
+  background-color: white;
+  box-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.right{
+  display:flex;
+  flex-direction:column;
+ 
+  gap:30px;
+  width:50%;
+}
+.left{
+  width:50%;
+}
+.right input{
+  height:25px;
+  width:150px;
+}
+.rightbtn{
+  background-color: black;
+  height:30px;
+  width:120px;
+  color:white;
+  border-radius:5px;
+}
